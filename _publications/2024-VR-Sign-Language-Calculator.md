@@ -58,5 +58,5 @@ Diagrams of hand gestures used in the calculator
 
 ![A diagram of custom operator gestures](https://asbmeyers.github.io/files/images/calculator/OperatorGestures.png)
 
-## [Download Full Report](https://asbmeyers.github.io/files/Cybersickness_as_Affected_by_Self-Motion_Perception_Instructions.pdf)
+## [Download Full Report](https://asbmeyers.github.io/files/VR_Sign_Language_Calculator.pdf)
 
