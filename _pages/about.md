@@ -15,17 +15,18 @@ I am passionate about teaching computer science and conducting computer science 
 
 I have substantial teaching experience as both a graduate and undergraduate teaching assistant at the University of Minnesota - Twin Cities, including experience in independently planning and giving lessons in discussion sections. These experiences are described in further detail under the Teaching tab.
 
-I hope to pursue a Ph.D. in Computer Science focused on both research and teaching. I am particularly interested in research involving computer graphics, visualization, extended reality, and human-centered computing, though I'm still exploring the particular research problems I would like to pursue. I also hope to expand the quality and scope of my teaching, as I have a deep interest in computer science education and developing effective ways of teaching computer science.
+I hope to pursue a Ph.D. in Computer Science and an academic career focused on both research and teaching. My research interests center on computational simulation and visualization of complex systems, particularly in the context of urban environments, transportation infrastructure, and multi-agent systems. I am interested in exploring how computational modelling, computer graphics, and artificial intelligence can be used to develop interactive simualted environments that allow people to investigate the behavior of complex systems, and understand the consequences of decisions within those systems. I am also interested in how intuitive interfaces and interaction technologies can make these environments more accessible and useful to researchers, professionals, and curious individuals alike. Alongside my research, I hope to continue developing as an educator and exploring effective methods of teaching computer science.
 
 Outside of academics, I enjoy game design, writing music, playing music, cooking, & baking.
 
 ## Research Interests
 
+* Computational Simulation and Modeling
+* Interactive Visualization
 * Computer Graphics
-* Extended Reality
+* Multi-Agent Systems
 * Human-Centered Computing
-* Computer Science Education
-* Theoretical Computer Science
+* Extended Reality
 
 ## Academic Background
 
