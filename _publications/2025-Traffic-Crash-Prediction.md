@@ -1,7 +1,7 @@
 ---
 title: "Traffic Crash Prediction"
 collection: publications
-category: research-project
+category: technical-project
 permalink: /projects/2025-Traffic-Crash-Prediction
 excerpt: >
         University of Minnesota - Twin Cities, Fall 2025<br>
